@@ -1,6 +1,6 @@
 #Benjamin Van der Ploeg
 #101139487
-#COMP3106A Assignment 2
+
 
 import pandas as pd
 import numpy as np
